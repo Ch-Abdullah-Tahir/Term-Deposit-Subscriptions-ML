@@ -1,0 +1,7 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+/bank+marketing.zip
+/bank-full.csv
+/bank-additional-full.csv
+/bank-additional.csv
